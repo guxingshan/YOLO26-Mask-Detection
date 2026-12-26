@@ -1,0 +1,9 @@
+# 数据集与训练配置
+path: ../datasets/mask_real
+train: images/train
+val: images/val
+
+nc: 2
+names:
+  0: with_mask
+  1: without_mask

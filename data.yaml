@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+# 真实人脸口罩佩戴检测数据集（YOLO 标准格式）
+# 来源：https://github.com/LforikC/face-mask-dataset
+# 许可证：CC BY-NC-SA 4.0；仅用于课程学习与非商业研究
+path: ./datasets/mask_real
+train: images/train
+val: images/val
+
+nc: 2
+names:
+  0: with_mask
+  1: without_mask
